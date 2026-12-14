@@ -1,8 +1,8 @@
 # Emberfall Protocol
 
-![Turn-based tactics](https://img.shields.io/badge/genre-turn--based%20tactics-ffb454)
-![No dependencies](https://img.shields.io/badge/dependencies-none-57e389)
-![License MIT](https://img.shields.io/badge/license-MIT-7dd8ff)
+[![make.fun · best-turn-based-tactics-game-20261214-1600](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261214-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261214-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600/janiyabautista613/emberfall-protocol-dec15/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261214-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261214-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600/janiyabautista613/emberfall-protocol-dec15/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261214-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261214-1600)
 
 Rogue weather machines have seized a terraced skyfarm. Command five robot
 gardeners — Warden, Lancer, Bloom Mortar, Patchdrone and Longshade — through
