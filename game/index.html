@@ -1,0 +1,70 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Protocol — turn-based skyfarm tactics</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <div id="logo">EMBERFALL <span>PROTOCOL</span></div>
+      <div id="mission-line">Turn-based tactics on a terraced skyfarm</div>
+    </div>
+    <div id="turn-order-wrap">
+      <div id="turn-order-label">TURN ORDER · ROUND <span id="round-num">1</span></div>
+      <div id="turn-order"></div>
+    </div>
+    <div id="top-actions">
+      <div id="score-box">SCORE <b id="score">0</b></div>
+      <button id="btn-danger" title="Show enemy threat range (D)">⚠ Danger</button>
+      <button id="btn-sound" title="Toggle sound (M)">🔊 Sound</button>
+      <button id="btn-help" title="How to play (H)">? Help</button>
+      <button id="btn-restart" title="Restart campaign (R)">↻ Restart</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="board-wrap">
+      <canvas id="board" width="792" height="576"></canvas>
+      <div id="banner" class="hidden"></div>
+      <div id="objective-bar"></div>
+    </section>
+
+    <aside id="sidebar">
+      <div id="phase-card">
+        <div id="phase-title">Your move</div>
+        <div id="phase-sub">Select a gardener.</div>
+      </div>
+
+      <div id="unit-card"></div>
+
+      <div id="actions">
+        <button id="btn-attack" class="action-btn">⚔ Attack</button>
+        <button id="btn-ability" class="action-btn">✦ Ability</button>
+        <button id="btn-overwatch" class="action-btn">◎ Overwatch</button>
+        <button id="btn-defend" class="action-btn">⛨ Defend</button>
+        <button id="btn-undo" class="action-btn">↩ Undo move</button>
+        <button id="btn-wait" class="action-btn primary">✔ End activation</button>
+      </div>
+
+      <div id="forecast" class="hidden"></div>
+
+      <div id="terrain-card"></div>
+
+      <div id="log-wrap">
+        <div id="log-title">BATTLE LOG</div>
+        <div id="log"></div>
+      </div>
+    </aside>
+  </main>
+</div>
+
+<div id="overlay" class="hidden"></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
